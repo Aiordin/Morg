@@ -30,11 +30,7 @@ Morg is an Android multi-window tool that opens a new task for a running app.
 
 ## Install
 
-1. Download `Morg-*.apk` from [Releases](../../releases/latest), or build it yourself.
-2. The first launch shows a welcome page explaining the three switches. Tap “Get started”.
-3. Turn on “Edge handle” and grant the two required permissions when prompted.
-4. “Open as” is fullscreen by default. Turn it on for window mode; the first time, Morg opens a real small window to confirm support.
-5. Once the service is running, you can turn on “Show toolbar” — a floating button at the bottom opens another instance in one tap.
+Download `Morg-*.apk` from [Releases](../../releases/latest), or build it yourself.
 
 ## Build
 
